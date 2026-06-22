@@ -265,8 +265,8 @@ sample_df = df.reset_index(drop=True)
 
 **Renet Reji**
 
-- GitHub: https://github.com/YOUR_USERNAME
-- LinkedIn: https://linkedin.com/in/YOUR_PROFILE
+- GitHub: https://github.com/Renet-Reji
+- LinkedIn: https://linkedin.com/in/renet-mammen-reji
 
 ---
 
