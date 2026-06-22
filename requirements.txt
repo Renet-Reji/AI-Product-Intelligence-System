@@ -1,0 +1,11 @@
+numpy
+pandas
+matplotlib
+Pillow
+torch
+torchvision
+scikit-learn
+ftfy
+regex
+tqdm
+git+https://github.com/openai/CLIP.git #to import CLIP model of OpenAI
