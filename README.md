@@ -9,7 +9,6 @@
 ![Python](https://img.shields.io/badge/Python-3.11-blue?logo=python)
 ![PyTorch](https://img.shields.io/badge/PyTorch-2.x-red?logo=pytorch)
 ![OpenAI CLIP](https://img.shields.io/badge/OpenAI-CLIP-success)
-![License](https://img.shields.io/badge/License-MIT-yellow)
 
 </p>
 
@@ -268,12 +267,6 @@ sample_df = df.reset_index(drop=True)
 
 - GitHub: https://github.com/YOUR_USERNAME
 - LinkedIn: https://linkedin.com/in/YOUR_PROFILE
-
----
-
-# License
-
-This project is licensed under the MIT License.
 
 ---
 
